@@ -29,7 +29,7 @@ Desenvolver uma aplicação responsiva e componentizada que consuma APIs públic
 ## 🚀 Como Executar o Projeto
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/SEU-USUARIO/nordeste-mar-e-sol.git](https://github.com/SEU-USUARIO/nordeste-mar-e-sol.git)
+   git clone [https://github.com/vanessaneres30/nordeste-mar-e-sol.git](https://github.com/vanessaneres30/nordeste-mar-e-sol.git)
 
 ## 📄 Licença
 Copyright (c) 2026 Vanessa Neres de Souza — Todos os direitos reservados.  
