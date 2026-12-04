@@ -142,14 +142,15 @@ export default function App() {
         )}
       </main>
 
-      <footer className="footer">
+            <footer className="footer">
         <p>
-          Dados meteorológicos e marinhos em tempo real via{' '}
+          © 2026 Vanessa Neres de Souza • Dados meteorológicos e marinhos via{' '}
           <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">
             Open-Meteo API
           </a>
         </p>
       </footer>
+
 
       <BeachModal beach={selectedBeach} onClose={() => setSelectedBeach(null)} />
     </div>
